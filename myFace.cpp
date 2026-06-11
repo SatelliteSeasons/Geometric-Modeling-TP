@@ -1,0 +1,25 @@
+#include "myFace.h"
+#include "myvector3d.h"
+#include "myHalfedge.h"
+#include "myVertex.h"
+#include <GL/glew.h>
+
+myFace::myFace(void)
+{
+	adjacent_halfedge = NULL;
+	normal = new myVector3D(1.0, 1.0, 1.0);
+}
+
+myFace::~myFace(void)
+{
+	if (normal) delete normal;
+}
+
+void myFace::computeNormal()
+{
+/**** TODO ****/
+	myHalfedge* prev = adjacent_halfedge->prev;
+	myHalfedge* next = adjacent_halfedge->next;
+	normal->setNormal(prev->source->point, adjacent_halfedge->source->point, next->source->point);
+
+}
