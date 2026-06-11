@@ -1,17 +1,17 @@
 # Geometric Modeling
 
-| Fonctionnalité à implémenter |
-|---|---|
-| `readFile` | FAIT |
-| `compute normals` | FAIT |
-| `Silhouette` | FAIT |
-| `Triangulation` — faces convexes | FAIT |
-| `Triangulation` — faces concaves | FAIT |
-| `Triangulation` — polygones avec trous | Non |
-| `Tests structure half-edge` | FAIT |
-| `Surface of revolution` | FAIT |
-| `Mesh simplification` | Non |
-| `Catmull-Clark subdivision` | Non |
+Fonctionnalité à implémenter :
+
+* `readFile` | FAIT |
+* `compute normals` | FAIT |
+* `Silhouette` | FAIT |
+* `Triangulation` — faces convexes | FAIT |
+* `Triangulation` — faces concaves | FAIT |
+* `Triangulation` — polygones avec trous | Non |
+* `Tests structure half-edge` | FAIT |
+* `Surface of revolution` | FAIT |
+* `Mesh simplification` | Non |
+* `Catmull-Clark subdivision` | Non |
 
 ---
 
@@ -34,8 +34,8 @@
 
 * Méthode : On boucle sur le vecteur halfedges.Et pour chaque arrête, on calcule son milieu (midX, midY, midZ) pour tracer un vecteur q allant de la caméra (camera_eye) vers l'arrête. On fait le produit scalaire entre q et la normale de la face actuelle (n1), puis avec la normale de la face jumelle (n2). Si n1 * n2 < 0, alors c'est une arrête de silhouette, on pousse les indices dans silhouette_edges.
 
-![Silhouette](Screenshot/silhouette.png)
-![Silhouette2](Screenshot/silhouette2.png)
+![Silhouette](Screenshot/Silhouette.png)
+![Silhouette2](Screenshot/Silhouette2.png)
 
 ---
 
